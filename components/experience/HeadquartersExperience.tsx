@@ -8,6 +8,7 @@ import {
   type CSSProperties,
 } from "react";
 import dynamic from "next/dynamic";
+import Image from "next/image";
 import Link from "next/link";
 import {
   Coins,
@@ -665,7 +666,22 @@ export function HeadquartersExperience() {
           <Link href="/privacy/">Privacy</Link>
           <Link href="/terms/">Terms</Link>
         </nav>
-        <p>© {new Date().getFullYear()} Office &amp; Cloud</p>
+        <div className={styles.credits}>
+          <p>© {new Date().getFullYear()} Office &amp; Cloud</p>
+          <a
+            className={styles.untitled}
+            href="https://untitledsoftware.com/"
+            title="Owned and made by Untitled Software"
+          >
+            <Image
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/brand/un-white.svg`}
+              alt="Owned and made by Untitled Software"
+              width={24}
+              height={13}
+              unoptimized
+            />
+          </a>
+        </div>
       </footer>
     </div>
   );

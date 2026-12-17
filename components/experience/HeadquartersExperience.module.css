@@ -748,6 +748,25 @@
 .footer a:hover {
   color: #b58dff;
 }
+.credits {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.untitled {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  margin: -8px -8px -8px 0;
+}
+.untitled img {
+  opacity: 0.45;
+}
+.untitled:is(:hover, :focus-visible) img {
+  opacity: 1;
+}
 .footer p {
   font-size: 11px;
   color: #979fb9;
@@ -1323,10 +1342,12 @@
     margin-top: 28px;
     gap: 17px 24px;
   }
+  .credits {
+    justify-content: space-between;
+    margin-top: 25px;
+  }
   .footer p {
     display: block;
-    margin-top: 25px;
-    font-size: 11px;
   }
 }
 @media (max-width: 374px) {
